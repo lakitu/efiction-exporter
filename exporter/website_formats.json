@@ -1,0 +1,22 @@
+{
+    "archiveofourown.org": {
+        "content-selector": "div.userstuff.module",
+        "navigation": {
+            "navigation-type": "next",
+            "next-chapter-selector": ".chapter.next>a",
+            "toc-selector": ""
+        },
+        "metadata-selectors": {
+            "title": "h2.title.heading",
+            "author": "a[rel='author']",
+            "publisher": "archiveofourown.org",
+            "date": "dd.published"
+        },
+        "content-selectors": {
+                "chapter-body": "div.userstuff.module",
+                "chapter-title": "h3.title"
+        },
+        "derived-from": ["https://archiveofourown.org/works/85521246/chapters/225934881"],
+        "last-verified": "16-06-2026"
+    }
+}
